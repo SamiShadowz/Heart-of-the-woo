@@ -1,0 +1,24 @@
+{
+  "name": "heart-of-the-woo",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "On-demand local snow shoveling and winter storm dispatch for Worcester, MA.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "lucide-react": "^1.92.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "autoprefixer": "^10.7.1",
+    "postcss": "^8.5.35",
+    "tailwindcss": "^3.4.19",
+    "vite": "^8.4.3"
+  }
+}
